@@ -2,6 +2,19 @@
 
 In-Keyboard Translate is an Android app and custom keyboard that lets you translate text without leaving the app you’re typing in. Pause typing to see a translation preview, then copy it or replace the original text.
 
+## Download for Android
+
+Visit [GitHub Releases](https://github.com/zezuu02/in-keyboard-translate/releases) for the Android beta. When the release is available, download the APK from **Assets** and open it on an Android 7.0 or newer device. If Android prompts you to allow installation from your browser or file manager, follow the prompt to install the app.
+
+## Try the in-app demo
+
+1. Open **In-Keyboard Translate** and choose a target language, such as Spanish.
+2. In the **Translate** tab, scroll to **In-Keyboard Quick Replace**.
+3. Long-press **friend** in the sample sentence, then tap **Translate** in the selection menu. On some devices it’s under **⋮**.
+4. Tap **Replace** to put the translation into the sample sentence, or **Copy** to keep the original text. The first translation may need an internet connection to download its language pack.
+
+To try live translation while typing, follow the app’s keyboard setup, then use the keyboard in a text field and pause for the preview.
+
 ## Features
 
 - Live translation previews in the keyboard
