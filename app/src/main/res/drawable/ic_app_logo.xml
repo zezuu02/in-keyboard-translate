@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+
+    <!-- Rounded square app badge -->
+    <path android:pathData="M18,2 H54 A16,16 0 0 1 70,18 V54 A16,16 0 0 1 54,70 H18 A16,16 0 0 1 2,54 V18 A16,16 0 0 1 18,2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="68"
+                android:endY="68"
+                android:startX="4"
+                android:startY="4"
+                android:type="linear">
+                <item
+                    android:color="#283593"
+                    android:offset="0.0" />
+                <item
+                    android:color="#3F51B5"
+                    android:offset="0.52" />
+                <item
+                    android:color="#00897B"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top-right curved arrow -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M44,17 Q54,17 54,26"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M51,23.5 L54,26.8 L57,23.5"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Bottom-left curved arrow -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M28,55 Q18,55 18,46"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FF74F8E5"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M15,48.5 L18,45.2 L21,48.5"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FF74F8E5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Back tile (Source 'A') -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M18,12 H34 A6,6 0 0 1 40,18 V34 A6,6 0 0 1 34,40 H18 A6,6 0 0 1 12,34 V18 A6,6 0 0 1 18,12 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M21,32.5 L26,19.5 L31,32.5"
+        android:strokeWidth="2.6"
+        android:strokeColor="#FF283593"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M22.8,28.2 H29.2"
+        android:strokeWidth="2.3"
+        android:strokeColor="#FF283593"
+        android:strokeLineCap="round" />
+
+    <!-- Front tile (Translated '文') -->
+    <path
+        android:fillColor="#FFE0FBF6"
+        android:pathData="M38,32 H54 A6,6 0 0 1 60,38 V54 A6,6 0 0 1 54,60 H38 A6,6 0 0 1 32,54 V38 A6,6 0 0 1 38,32 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M46,37.5 V40.5"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FF005B52"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M39.5,41 H52.5"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FF005B52"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M49,41 Q47,49 40,53"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FF005B52"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43,41 Q45,49 52,53"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FF005B52"
+        android:strokeLineCap="round" />
+</vector>
