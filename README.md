@@ -31,9 +31,7 @@ To try live translation while typing, follow the app’s keyboard setup, then us
 3. Open **In-Keyboard Translate** and follow the on-screen setup to enable and select the keyboard.
 4. Open a text field, choose a target language in the keyboard, and start typing.
 
-## Nepali translation
 
-Nepali requires an internet connection and a Google Cloud API key with Cloud Translation enabled. In the app, go to **Languages → Nepali cloud translation** to opt in and enter your key. When enabled, translations involving Nepali send text to Google Cloud, including live keyboard previews.
 
 ## Build from source
 
